@@ -1,0 +1,6 @@
+{
+  "name": "HousePlanToMeasure",
+  "description": "Construction drawing PDF analyzer that extracts wall dimensions, door and window schedules, net wall lengths, and room areas in decimal feet with print and Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
